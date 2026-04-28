@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>홍길동 — 웹 개발자</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #ffffff;
+      color: #333333;
+      line-height: 1.7;
+    }
+
+    /* 헤더 */
+    header {
+      background: #5c6bc0;
+      color: #ffffff;
+      padding: 64px 0 48px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 40px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      letter-spacing: -0.5px;
+    }
+    header p {
+      font-size: 18px;
+      opacity: 0.85;
+    }
+
+    /* 공통 섹션 */
+    section {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 56px 24px;
+    }
+    section + section {
+      border-top: 1px solid #f0f0f0;
+    }
+    h2 {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #5c6bc0;
+      margin-bottom: 20px;
+    }
+
+    /* 소개 */
+    .intro p {
+      font-size: 17px;
+      color: #444;
+      line-height: 1.8;
+    }
+
+    /* 스킬 배지 */
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .badge {
+      padding: 8px 18px;
+      border-radius: 20px;
+      background: #eef0fb;
+      color: #3949ab;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    /* 연락처 */
+    .contact p {
+      font-size: 16px;
+      color: #555;
+    }
+    .contact a {
+      color: #5c6bc0;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 32px;
+      font-size: 13px;
+      color: #aaa;
+      border-top: 1px solid #f0f0f0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>홍길동</h1>
+    <p>웹 개발자</p>
+  </header>
+
+  <section class="intro">
+    <h2>소개</h2>
+    <p>안녕하세요, 사용자 중심의 웹 경험을 만드는 것을 좋아하는 웹 개발자 홍길동입니다.<br>
+    깔끔한 코드와 직관적인 인터페이스를 통해 사람들의 일상을 더 편리하게 만들고 싶습니다.</p>
+  </section>
+
+  <section>
+    <h2>스킬</h2>
+    <div class="skills">
+      <span class="badge">HTML</span>
+      <span class="badge">CSS</span>
+      <span class="badge">JavaScript</span>
+      <span class="badge">Python</span>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>연락처</h2>
+    <p>Email: <a href="mailto:hong@example.com">hong@example.com</a></p>
+  </section>
+
+  <footer>
+    &copy; 2026 홍길동
+  </footer>
+
+</body>
+</html>
